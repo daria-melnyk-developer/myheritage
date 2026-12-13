@@ -353,6 +353,7 @@ function card(id, cls = ""){
     ${isAnc(id) ? '<span class="star" title="прямий предок">★</span>' : ""}
     <div class="n">${esc(nm(p))}</div><div class="y">${esc(years(p))}</div></div>`;
 }
+let CURRENT = null;
 function openPerson(id, scroll){
   if (!P[id]) id = ROOT;
   const p = P[id];
@@ -397,7 +398,7 @@ function openPerson(id, scroll){
   const me = fv.querySelector(".pc.me");
   if (me) fv.scrollLeft = Math.max(0, me.offsetLeft + me.offsetWidth / 2 - fv.clientWidth / 2);
   renderDetail(id);
-  if (location.hash !== `#p/${id}`) history.replaceState(null, "", `#p/${id}`);
+  CURRENT = id;
   if (scroll) $("#family").scrollIntoView();
 }
 function drawLinks(id, fa, mo){
@@ -459,7 +460,7 @@ document.addEventListener("click", e => {
   if (!t || t.closest("#pedi") || t.closest(".results")) return;
   openPerson(t.dataset.id, !(t.closest("#fview") || t.closest("#detail")));
 });
-let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const m = location.hash.match(/^#p\/(\w+)/); openPerson(m ? m[1] : ROOT, false); }, 150); });
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => openPerson(CURRENT || ROOT, false), 150); });
 
 /* ---------- search ---------- */
 const norm = s => s.toLowerCase().replace(/[ʼ'’]/g, "").replace(/[іїиы]/g, "и").replace(/[єеёэ]/g, "е").replace(/ґ/g, "г");
@@ -559,9 +560,7 @@ const haystack = p => norm([p.given, p.surn, p.marnm, place(p.birth.place), plac
 
 /* ---------- start ---------- */
 (function(){
-  const m = location.hash.match(/^#p\/(\w+)/);
-  openPerson(m ? m[1] : ROOT, !!m);
-  addEventListener("hashchange", () => { const m2 = location.hash.match(/^#p\/(\w+)/); if (m2) openPerson(m2[1], true); });
+  openPerson(ROOT, false);
 })();
 </script>
 </body>
