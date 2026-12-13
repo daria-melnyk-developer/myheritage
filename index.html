@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Рід Несвітайло — родовід</title>
+<style>
+:root{
+  --parch:#f1e5c8; --paper:#fbf4e2; --ink:#2e2015; --muted:#7b6447; --line:#cdb68a; --soft:#eadcb8;
+  --red:#8e2c1d; --gold:#a8822f; --black:#24170e;
+  --own:#6b5a45; --own-bg:#efe5cf;
+  --nes:#2f5487; --nes-bg:#e2e8f0;
+  --rud:#4a6f35; --rud-bg:#e5ebd6;
+  --bai:#9d6a12; --bai-bg:#f4e6c4;
+  --tka:#93351f; --tka-bg:#f3dccf;
+  --serif:"PT Serif", "Noto Serif", Georgia, "Times New Roman", serif;
+  --sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --band:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16' viewBox='0 0 32 16'%3E%3Cpath d='M16 2 L23 8 L16 14 L9 8Z' fill='none' stroke='%238e2c1d' stroke-width='2.2'/%3E%3Crect x='14' y='6' width='4' height='4' fill='%2324170e'/%3E%3Cpath d='M0 8h5M27 8h5' stroke='%2324170e' stroke-width='2'/%3E%3Crect x='2' y='2' width='2' height='2' fill='%238e2c1d'/%3E%3Crect x='28' y='12' width='2' height='2' fill='%238e2c1d'/%3E%3Crect x='2' y='12' width='2' height='2' fill='%238e2c1d'/%3E%3Crect x='28' y='2' width='2' height='2' fill='%238e2c1d'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font-family:var(--serif);font-size:17.5px;line-height:1.6;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 0%, rgba(255,250,232,.85), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 0% 100%, rgba(160,120,60,.12), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 100% 60%, rgba(160,120,60,.10), transparent 70%),
+    var(--parch);
+  background-attachment:fixed}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.band{height:16px;background:var(--band) repeat-x center;opacity:.9}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(241,229,200,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;white-space:nowrap}
+nav .brand{font-weight:700;font-size:19px;text-decoration:none;margin-right:auto;color:var(--red);letter-spacing:.02em}
+nav a.lnk{text-decoration:none;color:var(--muted);font-size:16px}
+nav a.lnk:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:34px 0 50px;text-align:center}
+.hero .tree{width:170px;height:auto;display:block;margin:10px auto 0}
+.hero .orn{color:var(--red);letter-spacing:.45em;font-size:13px;text-transform:uppercase;margin-top:6px}
+.hero h1{font-weight:700;font-size:clamp(40px,6.4vw,70px);line-height:1.05;margin:10px 0 12px;color:var(--black)}
+.hero .names{font-style:italic;color:var(--muted);font-size:clamp(17px,2.2vw,21px)}
+.hero .epi{max-width:620px;margin:22px auto 0;font-size:18px;color:var(--ink)}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:26px}
+.stat{background:var(--paper);border:3px double var(--line);border-radius:6px;padding:12px 22px;min-width:150px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--red)}
+.stat span{color:var(--muted);font-size:14.5px}
+.hero .cta{display:inline-block;margin-top:30px;padding:12px 28px;border-radius:4px;background:var(--red);color:#fbf4e2;text-decoration:none;font-size:17px;letter-spacing:.03em;box-shadow:0 0 0 3px var(--parch),0 0 0 4px var(--red)}
+
+section{padding:52px 0}
+section h2{font-size:clamp(30px,3.6vw,40px);margin:0 0 4px;color:var(--black);display:flex;align-items:center;gap:14px}
+section h2::before{content:"❧";color:var(--gold);font-size:.8em;transform:scaleX(-1)}
+section .sub{color:var(--muted);margin:0 0 26px;max-width:780px;font-size:17px}
+
+.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin:0 0 18px;font-size:15px;color:var(--muted)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:7px;border:2px solid}
+
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;box-shadow:inset 0 0 0 5px var(--paper), inset 0 0 0 6px var(--soft)}
+
+/* pedigree */
+#tree .wrap{max-width:1520px}
+.pedi{overflow:auto;padding:12px}
+.pedi svg{display:block}
+.pbox{cursor:pointer}
+.pbox:hover rect.o{filter:drop-shadow(0 3px 5px rgba(80,50,20,.25))}
+
+/* family explorer */
+.search{position:relative;max-width:470px;margin-bottom:22px}
+.search input{width:100%;padding:12px 16px 12px 42px;border-radius:4px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:16.5px;outline:none}
+.search input:focus{border-color:var(--red)}
+.search svg{position:absolute;left:14px;top:14px;opacity:.5}
+.results{position:absolute;left:0;right:0;top:50px;background:var(--paper);border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 30px rgba(60,40,10,.18);z-index:10;max-height:340px;overflow:auto;display:none}
+.results button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 14px;cursor:pointer;border-bottom:1px solid var(--soft)}
+.results button:hover{background:var(--soft)}
+.results small{color:var(--muted)}
+
+.explorer{display:grid;grid-template-columns:1fr;gap:18px}
+.fview{padding:26px 18px 28px;overflow-x:auto}
+.fcanvas{position:relative;width:max-content;min-width:100%}
+.fcanvas svg.links{position:absolute;left:0;top:0;pointer-events:none}
+.lbl{position:sticky;left:0;width:max-content;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-family:var(--sans)}
+.frow{position:relative;display:flex;justify-content:center;flex-wrap:nowrap;gap:12px 14px;margin:0 0 34px}
+.frow:last-of-type{margin-bottom:0}
+.group{display:flex;gap:10px;align-items:stretch}
+.group + .group{margin-left:22px}
+.pc{width:172px;border:3px double;border-radius:4px;padding:8px 11px 9px;cursor:pointer;text-align:left;position:relative;transition:transform .12s, box-shadow .12s}
+.pc:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(80,50,20,.18)}
+.pc .n{font-weight:700;font-size:15.5px;line-height:1.25}
+.pc .y{font-size:13.5px;color:var(--muted);margin-top:3px;font-family:var(--sans)}
+.pc.me{width:200px;box-shadow:0 0 0 5px rgba(142,44,29,.14);transform:scale(1.04)}
+.pc.me .n{font-size:17px}
+.pc.sm{width:138px;padding:7px 9px}
+.pc.sm .n{font-size:14.5px}
+.pc.empty{border-style:dashed;border-width:1.5px;color:var(--muted);cursor:default;background:transparent}
+.pc.empty:hover{transform:none;box-shadow:none}
+.pc .star{position:absolute;right:7px;top:4px;color:var(--gold);font-size:13px}
+.couple-sep{align-self:center;color:var(--red);font-size:20px}
+
+.detail{padding:24px 28px}
+.detail .dgrid{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:10px 36px}
+.detail .badge{display:inline-block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:2px;margin-bottom:10px;font-family:var(--sans)}
+.detail h3{font-size:30px;line-height:1.12;margin:0 0 4px;color:var(--black)}
+.detail .maiden{color:var(--muted);font-style:italic;margin-bottom:6px}
+.detail .rel{font-weight:700;color:var(--red);margin-bottom:12px}
+.detail dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:8px 12px;font-size:16.5px}
+.detail dt{color:var(--muted)}
+.detail dd{margin:0}
+.detail .plinks a{cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.detail .plinks a:hover{text-decoration-color:var(--red);color:var(--red)}
+.detail .note{margin-top:14px;font-size:15px;color:var(--muted);border-top:1px solid var(--soft);padding-top:10px}
+
+/* branches */
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.bcard{padding:0 0 20px;display:flex;flex-direction:column;overflow:hidden}
+.bcard .crest{height:10px}
+.bcard .in{padding:18px 22px 0;display:flex;flex-direction:column;flex:1}
+.bcard h3{font-size:25px;margin:0 0 2px}
+.bcard .meta{color:var(--muted);font-size:15px;margin-bottom:12px}
+.bcard p{margin:0 0 14px;font-size:16.5px}
+.bcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chip{font-size:14px;padding:2px 10px;border-radius:2px;background:var(--soft)}
+.bcard button{margin-top:auto;align-self:flex-start;border:2px solid;border-radius:3px;background:none;padding:6px 16px;cursor:pointer;font-size:15.5px}
+
+/* chronicle */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{border:1.5px solid var(--line);background:var(--paper);border-radius:3px;padding:5px 14px;cursor:pointer;font-size:15.5px}
+.filters button.on{background:var(--red);border-color:var(--red);color:#fbf4e2}
+.tl{position:relative;margin-left:96px;border-left:2px solid var(--line);padding-left:28px}
+.tl .ev{position:relative;padding:8px 0;cursor:pointer}
+.tl .ev:hover .t{color:var(--red)}
+.tl .ev .yr{position:absolute;left:-124px;width:82px;text-align:right;font-weight:700;font-size:19px;top:6px;color:var(--black)}
+.tl .ev .dot{position:absolute;left:-36px;top:15px;width:14px;height:14px;transform:rotate(45deg);border:2.5px solid;background:var(--parch)}
+.tl .ev .t{font-size:17px}
+.tl .ev .w{font-size:15px;color:var(--muted)}
+.tl .dec{color:var(--red);font-size:15px;letter-spacing:.18em;text-transform:uppercase;margin:24px 0 4px}
+.tl .hidden{display:none}
+
+/* people */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.pitem{background:var(--paper);border:1px solid var(--line);border-left:6px solid;border-radius:3px;padding:10px 13px;cursor:pointer;text-align:left}
+.pitem:hover{box-shadow:0 4px 12px rgba(80,50,20,.14)}
+.pitem .n{font-weight:700}
+.pitem .y{color:var(--muted);font-size:14.5px;font-family:var(--sans)}
+.pitem .r{font-size:14px;color:var(--muted);margin-top:2px}
+
+footer{padding:30px 0 50px;color:var(--muted);font-size:15px;text-align:center}
+
+@media (max-width: 600px){
+  body{font-size:16.5px}
+  .wrap{padding:0 14px}
+  nav a.lnk{font-size:15px}
+  .pc{width:146px;padding:7px 9px}
+  .pc.me{width:166px}
+  .pc .n{font-size:14.5px}
+  .group + .group{margin-left:0}
+  .detail{padding:18px}
+  .detail .dgrid{grid-template-columns:1fr}
+  .detail dl{grid-template-columns:110px 1fr}
+  .tl{margin-left:66px;padding-left:22px}
+  .tl .ev .yr{left:-90px;width:56px;font-size:17px}
+  .tl .ev .dot{left:-30px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Рід Несвітайло</a>
+  <a class="lnk" href="#tree">Дерево</a>
+  <a class="lnk" href="#family">Родина</a>
+  <a class="lnk" href="#branches">Гілки</a>
+  <a class="lnk" href="#chronicle">Літопис</a>
+  <a class="lnk" href="#people">Усі люди</a>
+</div></nav>
+<div class="band"></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <svg class="tree" viewBox="0 0 200 230" aria-hidden="true">
+    <g fill="none" stroke="#24170e" stroke-width="3.2" stroke-linecap="round">
+      <path d="M100 196V58"/>
+      <path d="M100 168 Q132 160 152 132"/><path d="M100 168 Q68 160 48 132"/>
+      <path d="M100 132 Q128 124 142 98"/><path d="M100 132 Q72 124 58 98"/>
+      <path d="M100 100 Q120 92 128 70"/><path d="M100 100 Q80 92 72 70"/>
+    </g>
+    <g fill="#4a6f35">
+      <ellipse cx="126" cy="158" rx="11" ry="5" transform="rotate(-30 126 158)"/><ellipse cx="74" cy="158" rx="11" ry="5" transform="rotate(30 74 158)"/>
+      <ellipse cx="122" cy="122" rx="10" ry="4.5" transform="rotate(-32 122 122)"/><ellipse cx="78" cy="122" rx="10" ry="4.5" transform="rotate(32 78 122)"/>
+      <ellipse cx="116" cy="90" rx="9" ry="4" transform="rotate(-40 116 90)"/><ellipse cx="84" cy="90" rx="9" ry="4" transform="rotate(40 84 90)"/>
+    </g>
+    <g fill="#8e2c1d">
+      <circle cx="152" cy="128" r="8"/><circle cx="48" cy="128" r="8"/>
+      <circle cx="142" cy="94" r="7"/><circle cx="58" cy="94" r="7"/>
+      <circle cx="128" cy="66" r="6"/><circle cx="72" cy="66" r="6"/>
+      <g transform="translate(100 44)">
+        <ellipse rx="6" ry="15" cy="-6"/><ellipse rx="6" ry="15" cy="-6" transform="rotate(50)"/><ellipse rx="6" ry="15" cy="-6" transform="rotate(-50)"/>
+      </g>
+      <path d="M72 222 Q100 232 128 222 L118 196 H82Z"/>
+    </g>
+    <g fill="#a8822f"><circle cx="152" cy="128" r="3"/><circle cx="48" cy="128" r="3"/><circle cx="142" cy="94" r="2.6"/><circle cx="58" cy="94" r="2.6"/><circle cx="100" cy="44" r="5"/>
+      <rect x="86" y="204" width="6" height="6" transform="rotate(45 89 207)"/><rect x="108" y="204" width="6" height="6" transform="rotate(45 111 207)"/></g>
+  </svg>
+  <div class="orn">Родовід</div>
+  <h1>Рід Несвітайло</h1>
+  <div class="names">Мельник · Несвітайло · Рудченко · Баймуханбетов · Ткаченко · Чубун · Мисько</div>
+  <p class="epi" id="epi"></p>
+  <div class="stats" id="stats"></div>
+  <a class="cta" href="#tree">Розгорнути дерево</a>
+</div></header>
+<div class="band"></div>
+
+<section id="tree"><div class="wrap">
+  <h2>Дерево предків</h2>
+  <p class="sub">Прямі предки Дар'ї по всіх лініях — сім поколінь. Натисніть на людину, щоб побачити її родину: батьків, братів і сестер, подружжя та дітей.</p>
+  <div class="legend" id="legend"></div>
+  <div class="panel pedi" id="pedi"></div>
+</div></section>
+
+<section id="family"><div class="wrap">
+  <h2>Родина</h2>
+  <p class="sub">Оберіть будь-кого з дерева — тут з'являться батьки, брати й сестри, подружжя та діти. ★ — прямий предок Дар'ї.</p>
+  <div class="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Знайти людину: ім'я або прізвище" autocomplete="off">
+    <div class="results" id="results"></div>
+  </div>
+  <div class="explorer">
+    <div class="panel fview" id="fview"></div>
+    <aside class="panel detail" id="detail"></aside>
+  </div>
+</div></section>
+
+<section id="branches"><div class="wrap">
+  <h2>Гілки роду</h2>
+  <p class="sub">Чотири лінії, що сходяться в родині Дар'ї, — через дідусів і бабусь.</p>
+  <div class="bgrid" id="bgrid"></div>
+</div></section>
+
+<section id="chronicle"><div class="wrap">
+  <h2>Літопис роду</h2>
+  <p class="sub">Народження, шлюби та смерті — усе, що відомо з датами, за порядком.</p>
+  <div class="filters" id="filters"></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="people"><div class="wrap">
+  <h2>Усі люди</h2>
+  <p class="sub" id="peoplesub"></p>
+  <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q2" type="search" placeholder="Фільтр за ім'ям, прізвищем або місцем" autocomplete="off"></div>
+  <div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<div class="band"></div>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+const DATA = {"root": "I500001", "people": {"I500001": {"id": "I500001", "given": "Дар'я", "surn": "Несвітайло", "marnm": "Мельник", "sex": "F", "birth": {"date": "8 січня 1993", "place": "Київ", "key": [1993, 1, 8]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500001", "fams": ["F500003"], "gen": 0, "branch": "own", "rel": "Укладачка родоводу"}, "I500002": {"id": "I500002", "given": "Валентина", "surn": "Баймуханбетова", "marnm": "Несвітайло", "sex": "F", "birth": {"date": "1964", "place": "Україна", "key": [1964, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500002", "fams": ["F500001"], "gen": 1, "branch": "own", "rel": "Мати"}, "I500003": {"id": "I500003", "given": "Володимир", "surn": "Несвітайло", "marnm": "", "sex": "M", "birth": {"date": "1958", "place": "Україна", "key": [1958, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500005", "fams": ["F500001"], "gen": 1, "branch": "own", "rel": "Батько"}, "I500004": {"id": "I500004", "given": "Надія", "surn": "Ткаченко", "marnm": "Баймуханбетова", "sex": "F", "birth": {"date": "3 листопада 1936", "place": "Землянка", "key": [1936, 11, 3]}, "death": {"date": "28 травня 1999", "place": "Землянка", "key": [1999, 5, 28]}, "dead": true, "famc": "F500007", "fams": ["F500002"], "gen": 2, "branch": "tka", "rel": "Бабуся"}, "I500005": {"id": "I500005", "given": "Каміт", "surn": "Баймуханбетов", "marnm": "", "sex": "M", "birth": {"date": "2 січня 1936", "place": "Ельтон", "key": [1936, 1, 2]}, "death": {"date": "17 жовтня 2010", "place": "Шостка", "key": [2010, 10, 17]}, "dead": true, "famc": "F500011", "fams": ["F500002"], "gen": 2, "branch": "bai", "rel": "Дідусь"}, "I500006": {"id": "I500006", "given": "Денис", "surn": "Мельник", "marnm": "", "sex": "M", "birth": {"date": "12 листопада 1992", "place": "Коростень", "key": [1992, 11, 12]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": null, "fams": ["F500003"], "gen": null, "branch": "own", "rel": "Дружина — Дар'я Мельник"}, "I500007": {"id": "I500007", "given": "Олена", "surn": "Несвітайло", "marnm": "", "sex": "F", "birth": {"date": "11 листопада 1987", "place": "Київ", "key": [1987, 11, 11]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500001", "fams": ["F500004"], "gen": null, "branch": "own", "rel": "Сестра Дар'ї"}, "I500008": {"id": "I500008", "given": "Поліна", "surn": "Калюжна", "marnm": "", "sex": "F", "birth": {"date": "6 січня 2015", "place": "Київ", "key": [2015, 1, 6]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500004", "fams": [], "gen": null, "branch": "own", "rel": "Батьки — Валентин Калюжний і Олена Несвітайло"}, "I500009": {"id": "I500009", "given": "Валентин", "surn": "Калюжний", "marnm": "", "sex": "M", "birth": {"date": "14 серпня 1983", "place": "Київ", "key": [1983, 8, 14]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": null, "fams": ["F500004"], "gen": null, "branch": "own", "rel": "Дружина — Олена Несвітайло"}, "I500010": {"id": "I500010", "given": "Єлизавета", "surn": "Калюжна", "marnm": "", "sex": "F", "birth": {"date": "14 грудня 2016", "place": "Київ", "key": [2016, 12, 14]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500004", "fams": [], "gen": null, "branch": "own", "rel": "Батьки — Валентин Калюжний і Олена Несвітайло"}, "I500011": {"id": "I500011", "given": "Іван", "surn": "Несвітайло", "marnm": "", "sex": "M", "birth": {"date": "20 червня 1928", "place": "Клишки", "key": [1928, 6, 20]}, "death": {"date": "16 травня 2010", "place": "Шостка", "key": [2010, 5, 16]}, "dead": true, "famc": "F500006", "fams": ["F500005"], "gen": 2, "branch": "nes", "rel": "Дідусь"}, "I500012": {"id": "I500012", "given": "Надія", "surn": "Рудченко", "marnm": "Несвітайло", "sex": "F", "birth": {"date": "28 листопада 1933", "place": "Івот", "key": [1933, 11, 28]}, "death": {"date": "8 червня 2002", "place": "Шостка", "key": [2002, 6, 8]}, "dead": true, "famc": "F500013", "fams": ["F500005"], "gen": 2, "branch": "rud", "rel": "Бабуся"}, "I500013": {"id": "I500013", "given": "Василь", "surn": "Несвітайло", "marnm": "", "sex": "M", "birth": {"date": "2 квітня 1894", "place": "Клишки", "key": [1894, 4, 2]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500026", "fams": ["F500006"], "gen": 3, "branch": "nes", "rel": "Прадід"}, "I500014": {"id": "I500014", "given": "Катерина", "surn": "Невдах", "marnm": "Несвітайло", "sex": "F", "birth": {"date": "1895", "place": "", "key": [1895, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500029", "fams": ["F500006"], "gen": 3, "branch": "nes", "rel": "Прабабуся"}, "I500015": {"id": "I500015", "given": "Ніна", "surn": "Несвітайло", "marnm": "Піщик", "sex": "F", "birth": {"date": "1 вересня 1955", "place": "Шостка", "key": [1955, 9, 1]}, "death": {"date": "10 січня 2008", "place": "Шостка", "key": [2008, 1, 10]}, "dead": true, "famc": "F500005", "fams": ["F500008"], "gen": null, "branch": "nes", "rel": "Сестра батька — Володимир Несвітайло"}, "I500016": {"id": "I500016", "given": "Мотрона Захаровна", "surn": "Чубун", "marnm": "Ткаченко", "sex": "F", "birth": {"date": "30 жовтня 1914", "place": "Землянка", "key": [1914, 10, 30]}, "death": {"date": "21 листопада 1971", "place": "Землянка", "key": [1971, 11, 21]}, "dead": true, "famc": "F500009", "fams": ["F500007"], "gen": 3, "branch": "tka", "rel": "Прабабуся"}, "I500017": {"id": "I500017", "given": "Феодор Андреевич", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "11 вересня 1909", "place": "Землянка", "key": [1909, 9, 11]}, "death": {"date": "серпень 1941", "place": "Київ", "key": [1941, 8, 0]}, "dead": true, "famc": "F500012", "fams": ["F500007"], "gen": 3, "branch": "tka", "rel": "Прадід"}, "I500018": {"id": "I500018", "given": "Анна", "surn": "Ткаченко", "marnm": "", "sex": "F", "birth": {"date": "9 квітня 1940", "place": "Землянка", "key": [1940, 4, 9]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500007", "fams": [], "gen": null, "branch": "tka", "rel": "Сестра бабусі — Надія Баймуханбетова"}, "I500019": {"id": "I500019", "given": "Михайло", "surn": "Піщик", "marnm": "", "sex": "M", "birth": {"date": "6 лютого 1955", "place": "Івот", "key": [1955, 2, 6]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": null, "fams": ["F500008"], "gen": null, "branch": "nes", "rel": "Дружина — Ніна Піщик"}, "I500020": {"id": "I500020", "given": "Оксана", "surn": "Піщик", "marnm": "", "sex": "F", "birth": {"date": "2 листопада 1981", "place": "Шостка", "key": [1981, 11, 2]}, "death": {"date": "6 квітня 2017", "place": "Шостка", "key": [2017, 4, 6]}, "dead": true, "famc": "F500008", "fams": [], "gen": null, "branch": "nes", "rel": "Батьки — Михайло Піщик і Ніна Піщик"}, "I500021": {"id": "I500021", "given": "Дмитро", "surn": "Піщик", "marnm": "", "sex": "M", "birth": {"date": "22 червня 1978", "place": "Шостка", "key": [1978, 6, 22]}, "death": {"date": "", "place": "", "key": null}, "dead": false, "famc": "F500008", "fams": [], "gen": null, "branch": "nes", "rel": "Батьки — Михайло Піщик і Ніна Піщик"}, "I500022": {"id": "I500022", "given": "Харитина", "surn": "Чубун", "marnm": "", "sex": "F", "birth": {"date": "близько 1891", "place": "Землянка", "key": [1891, 0, 0]}, "death": {"date": "1923", "place": "Землянка", "key": [1923, 0, 0]}, "dead": true, "famc": "F500010", "fams": ["F500009"], "gen": 4, "branch": "tka", "rel": "Прапрабабуся"}, "I500023": {"id": "I500023", "given": "Захарий", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "близько 1894", "place": "Землянка", "key": [1894, 0, 0]}, "death": {"date": "1930", "place": "Землянка", "key": [1930, 0, 0]}, "dead": true, "famc": "F500016", "fams": ["F500009"], "gen": 4, "branch": "tka", "rel": "Прапрадід"}, "I500024": {"id": "I500024", "given": "Роман", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "близько 1857", "place": "", "key": [1857, 0, 0]}, "death": {"date": "19 березня 1910", "place": "Землянка", "key": [1910, 3, 19]}, "dead": true, "famc": "F500017", "fams": ["F500010"], "gen": 5, "branch": "tka", "rel": "3× прадід"}, "I500025": {"id": "I500025", "given": "София", "surn": "", "marnm": "Чубун", "sex": "F", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500018", "fams": ["F500010"], "gen": 5, "branch": "tka", "rel": "3× прабабуся"}, "I500026": {"id": "I500026", "given": "Марина", "surn": "Чубун", "marnm": "", "sex": "F", "birth": {"date": "", "place": "Землянка", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500010", "fams": [], "gen": null, "branch": "tka", "rel": "Сестра прапрабабусі — Харитина Чубун"}, "I500027": {"id": "I500027", "given": "Феодосий", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "11 січня 1902", "place": "Землянка", "key": [1902, 1, 11]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500010", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прапрабабусі — Харитина Чубун"}, "I500028": {"id": "I500028", "given": "Федір", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "", "place": "Землянка", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500010", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прапрабабусі — Харитина Чубун"}, "I500029": {"id": "I500029", "given": "Уосіга", "surn": "", "marnm": "Баймухамбетова", "sex": "F", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500011"], "gen": 3, "branch": "bai", "rel": "Прабабуся"}, "I500030": {"id": "I500030", "given": "Айдукуш", "surn": "Баймухамбетов", "marnm": "", "sex": "M", "birth": {"date": "1909", "place": "Джаныбек, Западно-Казахстанская область, Казахстан", "key": [1909, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500011"], "gen": 3, "branch": "bai", "rel": "Прадід"}, "I500031": {"id": "I500031", "given": "Макрина", "surn": "Мисько", "marnm": "Ткаченко", "sex": "F", "birth": {"date": "близько 1879", "place": "", "key": [1879, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500014", "fams": ["F500012"], "gen": 4, "branch": "tka", "rel": "Прапрабабуся"}, "I500032": {"id": "I500032", "given": "Андрей", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "близько 1879", "place": "", "key": [1879, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500015", "fams": ["F500012"], "gen": 4, "branch": "tka", "rel": "Прапрадід"}, "I500033": {"id": "I500033", "given": "Уляна", "surn": "Базілевич", "marnm": "Рудченко", "sex": "F", "birth": {"date": "22 червня 1905", "place": "Івот", "key": [1905, 6, 22]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500013"], "gen": 3, "branch": "rud", "rel": "Прабабуся"}, "I500034": {"id": "I500034", "given": "Григорій", "surn": "Рудченко", "marnm": "", "sex": "M", "birth": {"date": "", "place": "Івот", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500013"], "gen": 3, "branch": "rud", "rel": "Прадід"}, "I500035": {"id": "I500035", "given": "Иулиания", "surn": "Ткаченко", "marnm": "", "sex": "F", "birth": {"date": "26 листопада 1902", "place": "Землянка", "key": [1902, 11, 26]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500012", "fams": [], "gen": null, "branch": "tka", "rel": "Сестра прадіда — Феодор Андреевич Ткаченко"}, "I500036": {"id": "I500036", "given": "Варвара", "surn": "Ткаченко", "marnm": "", "sex": "F", "birth": {"date": "4 грудня 1905", "place": "Землянка", "key": [1905, 12, 4]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500012", "fams": [], "gen": null, "branch": "tka", "rel": "Сестра прадіда — Феодор Андреевич Ткаченко"}, "I500037": {"id": "I500037", "given": "Пётр", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "3 червня 1913", "place": "Землянка", "key": [1913, 6, 3]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500012", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прадіда — Феодор Андреевич Ткаченко"}, "I500038": {"id": "I500038", "given": "Иоанн", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "19 вересня 1916", "place": "Землянка", "key": [1916, 9, 19]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500009", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прабабусі — Мотрона Захаровна Ткаченко"}, "I500039": {"id": "I500039", "given": "Феодор", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "18 травня 1919", "place": "Землянка", "key": [1919, 5, 18]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500009", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прабабусі — Мотрона Захаровна Ткаченко"}, "I500040": {"id": "I500040", "given": "Стефан", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "1 серпня 1896", "place": "Землянка", "key": [1896, 8, 1]}, "death": {"date": "13 жовтня 1896", "place": "", "key": [1896, 10, 13]}, "dead": true, "famc": "F500010", "fams": [], "gen": null, "branch": "tka", "rel": "Брат прапрабабусі — Харитина Чубун"}, "I500041": {"id": "I500041", "given": "Кодрат", "surn": "Мисько", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500021", "fams": ["F500014"], "gen": 5, "branch": "tka", "rel": "3× прадід"}, "I500042": {"id": "I500042", "given": "Параскева", "surn": "", "marnm": "Мисько", "sex": "F", "birth": {"date": "близько 1848", "place": "", "key": [1848, 0, 0]}, "death": {"date": "7 червня 1916", "place": "Землянка", "key": [1916, 6, 7]}, "dead": true, "famc": "F500022", "fams": ["F500014"], "gen": 5, "branch": "tka", "rel": "3× прабабуся"}, "I500043": {"id": "I500043", "given": "Харитон", "surn": "Мисько", "marnm": "", "sex": "M", "birth": {"date": "близько 1884", "place": "", "key": [1884, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500014", "fams": ["F500019"], "gen": null, "branch": "tka", "rel": "Брат прапрабабусі — Макрина Ткаченко"}, "I500044": {"id": "I500044", "given": "Косьма", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "близько 1851", "place": "", "key": [1851, 0, 0]}, "death": {"date": "4 червня 1905", "place": "Землянка", "key": [1905, 6, 4]}, "dead": true, "famc": "F500023", "fams": ["F500015"], "gen": 5, "branch": "tka", "rel": "3× прадід"}, "I500045": {"id": "I500045", "given": "Александр", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500016"], "gen": 5, "branch": "tka", "rel": "3× прадід"}, "I500046": {"id": "I500046", "given": "Стефан", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500017"], "gen": 6, "branch": "tka", "rel": "4× прадід"}, "I500047": {"id": "I500047", "given": "Павел", "surn": "", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500018"], "gen": 6, "branch": "tka", "rel": "4× прадід"}, "I500048": {"id": "I500048", "given": "Варвара", "surn": "Чубун", "marnm": "Мисько", "sex": "F", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500020", "fams": ["F500019"], "gen": null, "branch": "tka", "rel": "Чоловік — Харитон Мисько"}, "I500049": {"id": "I500049", "given": "Александр", "surn": "Мисько", "marnm": "", "sex": "M", "birth": {"date": "близько 1910", "place": "", "key": [1910, 0, 0]}, "death": {"date": "8 жовтня 1918", "place": "", "key": [1918, 10, 8]}, "dead": true, "famc": "F500019", "fams": [], "gen": null, "branch": "tka", "rel": "Батьки — Харитон Мисько і Варвара Мисько"}, "I500050": {"id": "I500050", "given": "Татиана", "surn": "Мисько", "marnm": "", "sex": "F", "birth": {"date": "10 січня 1913", "place": "Землянка", "key": [1913, 1, 10]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500019", "fams": [], "gen": null, "branch": "tka", "rel": "Батьки — Харитон Мисько і Варвара Мисько"}, "I500051": {"id": "I500051", "given": "Николай", "surn": "Мисько", "marnm": "", "sex": "M", "birth": {"date": "26 листопада 1919", "place": "Землянка", "key": [1919, 11, 26]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500019", "fams": [], "gen": null, "branch": "tka", "rel": "Батьки — Харитон Мисько і Варвара Мисько"}, "I500052": {"id": "I500052", "given": "Лаврентий", "surn": "Чубун", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500020"], "gen": null, "branch": "tka", "rel": "Донька — Варвара Мисько"}, "I500053": {"id": "I500053", "given": "Кирилл", "surn": "Мисько", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500021"], "gen": 6, "branch": "tka", "rel": "4× прадід"}, "I500054": {"id": "I500054", "given": "Василий", "surn": "", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500022"], "gen": 6, "branch": "tka", "rel": "4× прадід"}, "I500055": {"id": "I500055", "given": "Евфим", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500023"], "gen": 6, "branch": "tka", "rel": "4× прадід"}, "I500056": {"id": "I500056", "given": "Никифор", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "близько 1880", "place": "", "key": [1880, 0, 0]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500015", "fams": ["F500024"], "gen": null, "branch": "tka", "rel": "Брат прапрадіда — Андрей Ткаченко"}, "I500057": {"id": "I500057", "given": "Ирина", "surn": "", "marnm": "Ткаченко", "sex": "F", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500025", "fams": ["F500024"], "gen": null, "branch": "tka", "rel": "Чоловік — Никифор Ткаченко"}, "I500058": {"id": "I500058", "given": "Иоанн", "surn": "Ткаченко", "marnm": "", "sex": "M", "birth": {"date": "18 жовтня 1909", "place": "Землянка", "key": [1909, 10, 18]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500024", "fams": [], "gen": null, "branch": "tka", "rel": "Батьки — Никифор Ткаченко і Ирина Ткаченко"}, "I500059": {"id": "I500059", "given": "Михаил", "surn": "", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500025"], "gen": null, "branch": "tka", "rel": "Донька — Ирина Ткаченко"}, "I500060": {"id": "I500060", "given": "Димитрий", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500027", "fams": ["F500026"], "gen": 4, "branch": "nes", "rel": "Прапрадід"}, "I500061": {"id": "I500061", "given": "Екатерина", "surn": "", "marnm": "Несвитайло", "sex": "F", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500028", "fams": ["F500026"], "gen": 4, "branch": "nes", "rel": "Прапрабабуся"}, "I500062": {"id": "I500062", "given": "Пётр", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500027"], "gen": 5, "branch": "nes", "rel": "3× прадід"}, "I500063": {"id": "I500063", "given": "Филипп", "surn": "", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500028"], "gen": 5, "branch": "nes", "rel": "3× прадід"}, "I500064": {"id": "I500064", "given": "Андрей", "surn": "Невдах", "marnm": "", "sex": "M", "birth": {"date": "", "place": "", "key": null}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": null, "fams": ["F500029"], "gen": 4, "branch": "nes", "rel": "Прапрадід"}, "I500065": {"id": "I500065", "given": "Михаил", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "2 листопада 1918", "place": "Клишки", "key": [1918, 11, 2]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500006", "fams": [], "gen": null, "branch": "nes", "rel": "Брат дідуся — Іван Несвітайло"}, "I500066": {"id": "I500066", "given": "Николай", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "9 січня 1921", "place": "", "key": [1921, 1, 9]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500006", "fams": [], "gen": null, "branch": "nes", "rel": "Брат дідуся — Іван Несвітайло"}, "I500067": {"id": "I500067", "given": "Евдокия", "surn": "Несвитайло", "marnm": "", "sex": "F", "birth": {"date": "25 лютого 1888", "place": "Клишки", "key": [1888, 2, 25]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500026", "fams": [], "gen": null, "branch": "nes", "rel": "Сестра прадіда — Василь Несвітайло"}, "I500068": {"id": "I500068", "given": "Прокофий", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "5 липня 1890", "place": "Клишки", "key": [1890, 7, 5]}, "death": {"date": "12 липня 1892", "place": "Клишки", "key": [1892, 7, 12]}, "dead": true, "famc": "F500026", "fams": [], "gen": null, "branch": "nes", "rel": "Брат прадіда — Василь Несвітайло"}, "I500069": {"id": "I500069", "given": "Михаил", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "21 листопада 1892", "place": "Клишки", "key": [1892, 11, 21]}, "death": {"date": "23 березня 1895", "place": "Клишки", "key": [1895, 3, 23]}, "dead": true, "famc": "F500026", "fams": [], "gen": null, "branch": "nes", "rel": "Брат прадіда — Василь Несвітайло"}, "I500070": {"id": "I500070", "given": "Пётр", "surn": "Несвитайло", "marnm": "", "sex": "M", "birth": {"date": "4 жовтня 1899", "place": "Клишки", "key": [1899, 10, 4]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500026", "fams": [], "gen": null, "branch": "nes", "rel": "Брат прадіда — Василь Несвітайло"}, "I500071": {"id": "I500071", "given": "Евфросиния", "surn": "Несвитайло", "marnm": "", "sex": "F", "birth": {"date": "27 вересня 1901", "place": "Клишки", "key": [1901, 9, 27]}, "death": {"date": "", "place": "", "key": null}, "dead": true, "famc": "F500026", "fams": [], "gen": null, "branch": "nes", "rel": "Сестра прадіда — Василь Несвітайло"}}, "fams": {"F500001": {"id": "F500001", "husb": "I500003", "wife": "I500002", "chil": ["I500007", "I500001"], "marr": {"date": "1 листопада 1986", "place": "Шостка", "key": [1986, 11, 1]}}, "F500002": {"id": "F500002", "husb": "I500005", "wife": "I500004", "chil": ["I500002"], "marr": {"date": "8 березня 1963", "place": "Землянка", "key": [1963, 3, 8]}}, "F500003": {"id": "F500003", "husb": "I500006", "wife": "I500001", "chil": [], "marr": {"date": "5 травня 2025", "place": "Київ", "key": [2025, 5, 5]}}, "F500004": {"id": "F500004", "husb": "I500009", "wife": "I500007", "chil": ["I500008", "I500010"], "marr": {"date": "1 серпня 2014", "place": "Київ", "key": [2014, 8, 1]}}, "F500005": {"id": "F500005", "husb": "I500011", "wife": "I500012", "chil": ["I500015", "I500003"], "marr": {"date": "", "place": "", "key": null}}, "F500006": {"id": "F500006", "husb": "I500013", "wife": "I500014", "chil": ["I500065", "I500066", "I500011"], "marr": {"date": "січень 1918", "place": "Клишки", "key": [1918, 1, 0]}}, "F500007": {"id": "F500007", "husb": "I500017", "wife": "I500016", "chil": ["I500004", "I500018"], "marr": {"date": "", "place": "", "key": null}}, "F500008": {"id": "F500008", "husb": "I500019", "wife": "I500015", "chil": ["I500021", "I500020"], "marr": {"date": "1977", "place": "Шостка", "key": [1977, 0, 0]}}, "F500009": {"id": "F500009", "husb": "I500023", "wife": "I500022", "chil": ["I500016", "I500038", "I500039"], "marr": {"date": "24 лютого 1913", "place": "Землянка", "key": [1913, 2, 24]}}, "F500010": {"id": "F500010", "husb": "I500024", "wife": "I500025", "chil": ["I500022", "I500040", "I500027", "I500028", "I500026"], "marr": {"date": "", "place": "", "key": null}}, "F500011": {"id": "F500011", "husb": "I500030", "wife": "I500029", "chil": ["I500005"], "marr": {"date": "", "place": "", "key": null}}, "F500012": {"id": "F500012", "husb": "I500032", "wife": "I500031", "chil": ["I500035", "I500036", "I500017", "I500037"], "marr": {"date": "3 лютого 1902", "place": "Землянка", "key": [1902, 2, 3]}}, "F500013": {"id": "F500013", "husb": "I500034", "wife": "I500033", "chil": ["I500012"], "marr": {"date": "", "place": "", "key": null}}, "F500014": {"id": "F500014", "husb": "I500041", "wife": "I500042", "chil": ["I500031", "I500043"], "marr": {"date": "", "place": "", "key": null}}, "F500015": {"id": "F500015", "husb": "I500044", "wife": null, "chil": ["I500032", "I500056"], "marr": {"date": "", "place": "", "key": null}}, "F500016": {"id": "F500016", "husb": "I500045", "wife": null, "chil": ["I500023"], "marr": {"date": "", "place": "", "key": null}}, "F500017": {"id": "F500017", "husb": "I500046", "wife": null, "chil": ["I500024"], "marr": {"date": "", "place": "", "key": null}}, "F500018": {"id": "F500018", "husb": "I500047", "wife": null, "chil": ["I500025"], "marr": {"date": "", "place": "", "key": null}}, "F500019": {"id": "F500019", "husb": "I500043", "wife": "I500048", "chil": ["I500049", "I500050", "I500051"], "marr": {"date": "22 січня 1906", "place": "Землянка", "key": [1906, 1, 22]}}, "F500020": {"id": "F500020", "husb": "I500052", "wife": null, "chil": ["I500048"], "marr": {"date": "", "place": "", "key": null}}, "F500021": {"id": "F500021", "husb": "I500053", "wife": null, "chil": ["I500041"], "marr": {"date": "", "place": "", "key": null}}, "F500022": {"id": "F500022", "husb": "I500054", "wife": null, "chil": ["I500042"], "marr": {"date": "", "place": "", "key": null}}, "F500023": {"id": "F500023", "husb": "I500055", "wife": null, "chil": ["I500044"], "marr": {"date": "", "place": "", "key": null}}, "F500024": {"id": "F500024", "husb": "I500056", "wife": "I500057", "chil": ["I500058"], "marr": {"date": "", "place": "", "key": null}}, "F500025": {"id": "F500025", "husb": "I500059", "wife": null, "chil": ["I500057"], "marr": {"date": "", "place": "", "key": null}}, "F500026": {"id": "F500026", "husb": "I500060", "wife": "I500061", "chil": ["I500067", "I500068", "I500069", "I500013", "I500070", "I500071"], "marr": {"date": "", "place": "", "key": null}}, "F500027": {"id": "F500027", "husb": "I500062", "wife": null, "chil": ["I500060"], "marr": {"date": "", "place": "", "key": null}}, "F500028": {"id": "F500028", "husb": "I500063", "wife": null, "chil": ["I500061"], "marr": {"date": "", "place": "", "key": null}}, "F500029": {"id": "F500029", "husb": "I500064", "wife": null, "chil": ["I500014"], "marr": {"date": "", "place": "", "key": null}}}};
+const META = {"date": "13.12.2026"};
+const P = DATA.people, F = DATA.fams, ROOT = DATA.root;
+const BR = {
+  own:{name:"Найближча родина", c:"var(--own)", bg:"var(--own-bg)", hex:"#6b5a45", bghex:"#efe5cf"},
+  nes:{name:"Несвітайло", c:"var(--nes)", bg:"var(--nes-bg)", hex:"#2f5487", bghex:"#e2e8f0"},
+  rud:{name:"Рудченко", c:"var(--rud)", bg:"var(--rud-bg)", hex:"#4a6f35", bghex:"#e5ebd6"},
+  bai:{name:"Баймуханбетов", c:"var(--bai)", bg:"var(--bai-bg)", hex:"#9d6a12", bghex:"#f4e6c4"},
+  tka:{name:"Ткаченко · Чубун · Мисько", c:"var(--tka)", bg:"var(--tka-bg)", hex:"#93351f", bghex:"#f3dccf"},
+};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const sur = p => (p.sex === "F" && p.marnm) ? p.marnm : p.surn;
+const nm = p => `${p.given} ${sur(p)}`.trim();
+const maiden = p => (p.sex === "F" && p.marnm && p.surn) ? `уроджена ${p.surn}` : "";
+const yr = d => d && d.key ? d.key[0] : null;
+function years(p){
+  const b = yr(p.birth), d = yr(p.death);
+  const ab = p.birth.date.startsWith("близько") ? "бл. " : "";
+  if (b && d) return `${ab}${b} – ${d}`;
+  if (b) return p.dead ? `${ab}${b} – ?` : `нар. ${b}`;
+  if (d) return `? – ${d}`;
+  return p.dead ? "роки невідомі" : "";
+}
+const parentsOf = id => { const f = F[P[id].famc]; return f ? [f.husb, f.wife] : [null, null]; };
+const bkey = id => P[id].birth.key || [9999, 0, 0];
+const byBirth = (a, b) => { const x = bkey(a), y = bkey(b); return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; };
+const isAnc = id => P[id].gen !== null && P[id].gen !== undefined && id !== ROOT;
+const place = s => (s || "").split(",")[0].trim();
+const born = p => p.sex === "F" ? "Народилася" : "Народився";
+const died = p => p.sex === "F" ? "Померла" : "Помер";
+
+/* ---------- hero ---------- */
+(function(){
+  const ids = Object.keys(P);
+  const ys = ids.flatMap(i => [yr(P[i].birth), yr(P[i].death)]).filter(Boolean);
+  const places = new Set(ids.flatMap(i => [place(P[i].birth.place), place(P[i].death.place)]).filter(x => x && x !== "Україна"));
+  const gens = Math.max(...ids.map(i => P[i].gen ?? 0)) + 1;
+  const span = Math.floor((new Date().getFullYear() - Math.min(...ys)) / 10) * 10;
+  $("#epi").textContent = `Від Клишок, Землянки та Івота — до Києва. ${gens} поколінь і понад ${span} років пам'яті роду.`;
+  const st = [[ids.length, "осіб у дереві"], [gens, "поколінь предків"], [Math.min(...ys), "найдавніша дата"], [places.size, "сіл і міст"]];
+  $("#stats").innerHTML = st.map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#legend").innerHTML = ["nes","rud","bai","tka"].map(k => `<span><i style="background:${BR[k].bg};border-color:${BR[k].c}"></i>${BR[k].name}</span>`).join("");
+  $("#foot").innerHTML = `<div style="color:var(--gold);font-size:22px">❦</div>Укладено за даними родинного дерева на MyHeritage · ${META.date} · ${ids.length} осіб`;
+})();
+
+/* ---------- pedigree ---------- */
+(function(){
+  const COL = 212, BW = 190, BH = 62, ROWH = 74, PAD = 12, TOPH = 34;
+  const kids = id => parentsOf(id).filter(Boolean);
+  const leaves = id => { const k = kids(id); return k.length ? k.reduce((s, x) => s + leaves(x), 0) : 1; };
+  const pos = {};
+  (function place_(id, top){
+    const k = kids(id); let y = top; const cs = [];
+    for (const x of k){ place_(x, y); cs.push(pos[x][1]); y += leaves(x) * ROWH; }
+    const cy = cs.length ? (cs[0] + cs[cs.length - 1]) / 2 : top + ROWH / 2;
+    pos[id] = [PAD + P[id].gen * COL, cy];
+  })(ROOT, TOPH);
+  const maxGen = Math.max(...Object.keys(pos).map(i => P[i].gen));
+  const W = PAD * 2 + maxGen * COL + BW, H = TOPH + leaves(ROOT) * ROWH + 8;
+  const GN = ["Дар'я", "Батьки", "Діди", "Прадіди", "Прапрадіди", "3× прадіди", "4× прадіди", "5× прадіди"];
+  const SERIF = "PT Serif, Noto Serif, Georgia, serif", SANS = "-apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif";
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  for (let g = 0; g <= maxGen; g++) s += `<text x="${PAD + g * COL + BW / 2}" y="20" text-anchor="middle" font-family="${SANS}" font-size="11.5" letter-spacing="1.6" fill="#8e2c1d">${GN[g].toUpperCase()}</text>`;
+  for (const id in pos){
+    const k = kids(id); if (!k.length) continue;
+    const [x, cy] = pos[id], x0 = x + BW, xm = x0 + (COL - BW) / 2, ys = k.map(i => pos[i][1]);
+    s += `<path d="M${x0},${cy}H${xm}M${xm},${Math.min(...ys, cy)}V${Math.max(...ys, cy)}" stroke="#b39a6c" stroke-width="1.6" fill="none"/>`;
+    for (const y of ys) s += `<path d="M${xm},${y}H${x0 + (COL - BW)}" stroke="#b39a6c" stroke-width="1.6" fill="none"/>`;
+  }
+  for (const id in pos){
+    const p = P[id], [x, cy] = pos[id], b = BR[p.branch], y = cy - BH / 2;
+    const name = nm(p), fs = Math.min(15, (BW - 22) / (0.58 * name.length));
+    const sub = [maiden(p).replace("уроджена", "уродж."), years(p)].filter(Boolean).join(" · ");
+    s += `<g class="pbox" data-id="${id}">
+      <rect class="o" x="${x}" y="${y}" width="${BW}" height="${BH}" rx="3" fill="${b.bghex}" stroke="${b.hex}" stroke-width="1.6"/>
+      <rect x="${x + 3}" y="${y + 3}" width="${BW - 6}" height="${BH - 6}" rx="2" fill="none" stroke="${b.hex}" stroke-width=".7" opacity=".7"/>
+      <text x="${x + 11}" y="${y + 23}" font-family="${SERIF}" font-size="${fs.toFixed(1)}" font-weight="700" fill="#2e2015">${esc(name)}</text>
+      <text x="${x + 11}" y="${y + 40}" font-family="${SANS}" font-size="${Math.min(12.5, (BW - 20) / (0.52 * Math.max(sub.length, 1))).toFixed(1)}" fill="#5b4631">${esc(sub)}</text>
+      <text x="${x + 11}" y="${y + 54}" font-family="${SANS}" font-size="11.5" fill="#8a7253">${esc(place(p.birth.place))}</text></g>`;
+  }
+  s += "</svg>";
+  $("#pedi").innerHTML = s;
+  $("#pedi").addEventListener("click", e => { const g = e.target.closest(".pbox"); if (g) openPerson(g.dataset.id, true); });
+})();
+
+/* ---------- family view ---------- */
+function card(id, cls = ""){
+  if (!id) return `<div class="pc empty"><div class="n">невідомо</div></div>`;
+  const p = P[id], b = BR[p.branch];
+  return `<div class="pc ${cls}" data-id="${id}" style="border-color:${b.c};background:${b.bg}">
+    ${isAnc(id) ? '<span class="star" title="прямий предок">★</span>' : ""}
+    <div class="n">${esc(nm(p))}</div><div class="y">${esc(years(p))}</div></div>`;
+}
+function openPerson(id, scroll){
+  if (!P[id]) id = ROOT;
+  const p = P[id];
+  const [fa, mo] = parentsOf(id);
+  const gp = x => x ? parentsOf(x) : [null, null];
+  const fam = p.famc ? F[p.famc] : null;
+  const sibs = fam ? fam.chil.slice().sort(byBirth) : [id];
+  const marriages = p.fams.map(fid => F[fid]);
+
+  let h = "";
+  if ([...gp(fa), ...gp(mo)].some(Boolean)){
+    h += `<div class="lbl">Бабусі й дідусі</div><div class="frow">`;
+    if (fa) h += `<div class="group" data-couple="gpf">${gp(fa).map(x => card(x)).join("")}</div>`;
+    if (mo) h += `<div class="group" data-couple="gpm">${gp(mo).map(x => card(x)).join("")}</div>`;
+    h += `</div>`;
+  }
+  if (fa || mo) h += `<div class="lbl">Батьки</div><div class="frow"><div class="group" data-couple="par">${card(fa)}${card(mo)}</div></div>`;
+  h += `<div class="lbl">${sibs.length > 1 ? "Брати й сестри" : (marriages.length ? "Подружжя" : "&nbsp;")}</div><div class="frow" data-sibrow="1">`;
+  for (const s of sibs){
+    if (s === id){
+      h += `<div class="group" data-couple="self">${card(id, "me")}`;
+      for (const m of marriages){ const sp = m.husb === id ? m.wife : m.husb; h += `<span class="couple-sep">⚭</span>${card(sp)}`; }
+      h += `</div>`;
+    } else h += `<div class="group">${card(s, "sm")}</div>`;
+  }
+  h += `</div>`;
+  const kidsAll = marriages.flatMap(m => m.chil.slice().sort(byBirth));
+  if (kidsAll.length) h += `<div class="lbl">Діти</div><div class="frow">${kidsAll.map(k => `<div class="group" data-kid="1">${card(k)}</div>`).join("")}</div>`;
+  const fv = $("#fview");
+  fv.innerHTML = `<div class="fcanvas">${h}<svg class="links"></svg></div>`;
+  drawLinks(id, fa, mo);
+  const me = fv.querySelector(".pc.me");
+  if (me) fv.scrollLeft = Math.max(0, me.offsetLeft + me.offsetWidth / 2 - fv.clientWidth / 2);
+  renderDetail(id);
+  if (location.hash !== `#p/${id}`) history.replaceState(null, "", `#p/${id}`);
+  if (scroll) $("#family").scrollIntoView();
+}
+function drawLinks(id, fa, mo){
+  const cv = $("#fview .fcanvas"), svg = cv.querySelector("svg.links"), R = cv.getBoundingClientRect();
+  svg.setAttribute("width", R.width); svg.setAttribute("height", R.height);
+  const box = el => { const r = el.getBoundingClientRect(); return {x: r.left - R.left, y: r.top - R.top, w: r.width, h: r.height}; };
+  const el = i => cv.querySelector(`.pc[data-id="${i}"]`);
+  let d = "";
+  const link = (parentEls, childEls) => {
+    parentEls = parentEls.filter(Boolean); childEls = childEls.filter(Boolean);
+    if (!parentEls.length || !childEls.length) return;
+    const pb = parentEls.map(box);
+    const px = pb.reduce((s, b) => s + b.x + b.w / 2, 0) / pb.length;
+    const py = Math.max(...pb.map(b => b.y + b.h));
+    const cb = childEls.map(box), cy = Math.min(...cb.map(b => b.y));
+    const my = cy - 12;
+    d += `M${px},${py}V${my}`;
+    const xs = cb.map(b => b.x + b.w / 2);
+    d += `M${Math.min(px, ...xs)},${my}H${Math.max(px, ...xs)}`;
+    for (const x of xs) d += `M${x},${my}V${cy}`;
+  };
+  const groupCards = sel => { const g = cv.querySelector(sel); return g ? [...g.querySelectorAll(".pc")] : []; };
+  if (fa) link(groupCards('[data-couple="gpf"]'), [el(fa)]);
+  if (mo) link(groupCards('[data-couple="gpm"]'), [el(mo)]);
+  const row = cv.querySelector("[data-sibrow]");
+  const sibEls = [...row.querySelectorAll(".group")].map(g => g.dataset.couple === "self" ? el(id) : g.querySelector(".pc"));
+  link(groupCards('[data-couple="par"]'), sibEls);
+  link(groupCards('[data-couple="self"]').filter(x => !x.classList.contains("empty")), [...cv.querySelectorAll("[data-kid] .pc")]);
+  svg.innerHTML = `<path d="${d}" stroke="#b39a6c" stroke-width="1.7" fill="none"/>`;
+}
+const plink = id => id ? `<a data-id="${id}">${esc(nm(P[id]))}</a>` : "невідомо";
+const evline = e => [e.date, e.place].filter(Boolean).map(esc).join(", ");
+function renderDetail(id){
+  const p = P[id], b = BR[p.branch];
+  const [fa, mo] = parentsOf(id);
+  let rows = "";
+  if (p.birth.date || p.birth.place) rows += `<dt>${born(p)}</dt><dd>${evline(p.birth)}</dd>`;
+  if (p.death.date || p.death.place) rows += `<dt>${died(p)}</dt><dd>${evline(p.death)}</dd>`;
+  else if (p.dead) rows += `<dt>${died(p)}</dt><dd>дата невідома</dd>`;
+  if (fa || mo) rows += `<dt>Батьки</dt><dd class="plinks">${[fa, mo].filter(Boolean).map(plink).join(" і ")}</dd>`;
+  for (const fid of p.fams){
+    const m = F[fid], sp = m.husb === id ? m.wife : m.husb;
+    rows += `<dt>${p.sex === "F" ? "Чоловік" : "Дружина"}</dt><dd class="plinks">${plink(sp)}${m.marr.date || m.marr.place ? `<br><small>шлюб: ${evline(m.marr)}</small>` : ""}</dd>`;
+    if (m.chil.length) rows += `<dt>Діти</dt><dd class="plinks">${m.chil.slice().sort(byBirth).map(plink).join(", ")}</dd>`;
+  }
+  const fam = p.famc ? F[p.famc] : null;
+  const sibs = fam ? fam.chil.filter(x => x !== id).sort(byBirth) : [];
+  if (sibs.length) rows += `<dt>Брати, сестри</dt><dd class="plinks">${sibs.map(plink).join(", ")}</dd>`;
+  $("#detail").innerHTML = `<div class="dgrid"><div><span class="badge" style="background:${b.bg};color:${b.c}">${b.name}</span>
+    <h3>${esc(nm(p))}</h3>${maiden(p) ? `<div class="maiden">${esc(maiden(p))}</div>` : ""}
+    <div class="rel">${esc(p.rel)}</div>
+    ${isAnc(id) ? `<div class="note">★ Прямий предок Дар'ї, ${p.gen}-те покоління.</div>` : ""}</div><dl>${rows}</dl></div>`;
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-id]");
+  if (!t || t.closest("#pedi") || t.closest(".results")) return;
+  openPerson(t.dataset.id, !(t.closest("#fview") || t.closest("#detail")));
+});
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const m = location.hash.match(/^#p\/(\w+)/); openPerson(m ? m[1] : ROOT, false); }, 150); });
+
+/* ---------- search ---------- */
+const norm = s => s.toLowerCase().replace(/[ʼ'’]/g, "").replace(/[іїиы]/g, "и").replace(/[єеёэ]/g, "е").replace(/ґ/g, "г");
+const haystack = p => norm([p.given, p.surn, p.marnm, place(p.birth.place), place(p.death.place)].join(" "));
+(function(){
+  const q = $("#q"), res = $("#results");
+  q.addEventListener("input", () => {
+    const v = norm(q.value.trim());
+    if (!v){ res.style.display = "none"; return; }
+    const hits = Object.keys(P).filter(i => v.split(/\s+/).every(w => haystack(P[i]).includes(w))).slice(0, 12);
+    res.innerHTML = hits.length ? hits.map(i => `<button data-id="${i}">${esc(nm(P[i]))} <small>${esc(years(P[i]))} · ${esc(P[i].rel)}</small></button>`).join("")
+                                : `<button disabled><small>нікого не знайдено</small></button>`;
+    res.style.display = "block";
+  });
+  res.addEventListener("click", e => { const b = e.target.closest("button[data-id]"); if (!b) return; res.style.display = "none"; q.value = ""; openPerson(b.dataset.id, true); });
+  q.addEventListener("keydown", e => { if (e.key === "Enter"){ const b = res.querySelector("button[data-id]"); if (b) b.click(); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) res.style.display = "none"; });
+})();
+
+/* ---------- branches ---------- */
+(function(){
+  const members = {nes: [], rud: [], bai: [], tka: []};
+  for (const i in P) if (members[P[i].branch]) members[P[i].branch].push(i);
+  $("#bgrid").innerHTML = ["nes","rud","bai","tka"].map(k => {
+    const ids = members[k], b = BR[k];
+    const ys = ids.map(i => yr(P[i].birth)).filter(Boolean);
+    const pl = {};
+    ids.forEach(i => { const x = place(P[i].birth.place); if (x && x !== "Україна") pl[x] = (pl[x] || 0) + 1; });
+    const places = Object.entries(pl).sort((a, c) => c[1] - a[1]).map(([x, n]) => `<span class="chip">${esc(x)} · ${n}</span>`).join("");
+    const deepest = ids.filter(i => P[i].gen !== null).sort((a, c) => P[c].gen - P[a].gen)[0];
+    const gp = ids.find(i => P[i].gen === 2);
+    return `<div class="panel bcard"><div class="crest" style="background:${b.c}"></div><div class="in">
+      <h3 style="color:${b.c}">${b.name}</h3>
+      <div class="meta">${ids.length} осіб${ys.length ? ` · з ${Math.min(...ys)} року` : ""}</div>
+      <p>Через ${P[gp].sex === "F" ? "бабусю" : "дідуся"} <b>${esc(nm(P[gp]))}</b>. Найдавніший відомий предок — ${esc(nm(P[deepest]))} (${esc(P[deepest].rel.toLowerCase())}).</p>
+      <div class="chips">${places}</div>
+      <button style="border-color:${b.c};color:${b.c}" data-id="${gp}">Відкрити гілку →</button></div></div>`;
+  }).join("");
+})();
+
+/* ---------- chronicle ---------- */
+(function(){
+  const ev = [];
+  for (const i in P){
+    const p = P[i];
+    if (p.birth.key) ev.push({k: p.birth.key, id: i, br: p.branch, t: `${born(p)} ${nm(p)}`, w: [p.birth.date, place(p.birth.place)]});
+    if (p.death.key) ev.push({k: p.death.key, id: i, br: p.branch, t: `${died(p)} ${nm(p)}`, w: [p.death.date, place(p.death.place)]});
+  }
+  for (const f in F){
+    const m = F[f]; if (!m.marr.key) continue;
+    const a = m.husb ? nm(P[m.husb]) : "?", b = m.wife ? nm(P[m.wife]) : "?", anchor = m.husb || m.wife;
+    ev.push({k: m.marr.key, id: anchor, br: P[anchor].branch, t: `Шлюб: ${a} і ${b}`, w: [m.marr.date, place(m.marr.place)]});
+  }
+  ev.sort((a, b) => a.k[0] - b.k[0] || a.k[1] - b.k[1] || a.k[2] - b.k[2]);
+  let h = "", lastDec = null;
+  for (const e of ev){
+    const dec = Math.floor(e.k[0] / 10) * 10;
+    if (dec !== lastDec){ h += `<div class="dec" data-dec="${dec}">${dec}-ті роки</div>`; lastDec = dec; }
+    h += `<div class="ev" data-br="${e.br}" data-dec="${dec}" data-year="${e.k[0]}" data-id="${e.id}"><span class="yr">${e.k[0]}</span>
+      <span class="dot" style="border-color:${BR[e.br].c}"></span><div class="t">${esc(e.t)}</div><div class="w">${e.w.filter(Boolean).map(esc).join(", ")}</div></div>`;
+  }
+  $("#tl").innerHTML = h;
+  function relabel(){
+    let prev = null;
+    $("#tl").querySelectorAll(".ev:not(.hidden)").forEach(x => {
+      x.querySelector(".yr").style.visibility = x.dataset.year === prev ? "hidden" : "visible";
+      prev = x.dataset.year;
+    });
+  }
+  relabel();
+  const keys = ["all", "own", "nes", "rud", "bai", "tka"];
+  $("#filters").innerHTML = keys.map(k => `<button data-f="${k}" class="${k === "all" ? "on" : ""}">${k === "all" ? "Усі гілки" : BR[k].name}</button>`).join("");
+  $("#filters").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    $("#filters").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+    const f = b.dataset.f, seen = new Set();
+    $("#tl").querySelectorAll(".ev").forEach(x => { const on = f === "all" || x.dataset.br === f; x.classList.toggle("hidden", !on); if (on) seen.add(x.dataset.dec); });
+    $("#tl").querySelectorAll(".dec").forEach(x => x.classList.toggle("hidden", !seen.has(x.dataset.dec)));
+    relabel();
+  });
+})();
+
+/* ---------- people ---------- */
+(function(){
+  const ids = Object.keys(P).sort((a, b) => (sur(P[a]) || "яя").localeCompare(sur(P[b]) || "яя", "uk") || P[a].given.localeCompare(P[b].given, "uk"));
+  $("#peoplesub").textContent = `Усі ${ids.length} осіб із дерева — за прізвищем. Натисніть, щоб відкрити родину.`;
+  $("#pgrid").innerHTML = ids.map(i => { const p = P[i];
+    return `<button class="pitem" data-id="${i}" data-h="${esc(haystack(p))}" style="border-left-color:${BR[p.branch].c}">
+      <div class="n">${esc(nm(p))}${isAnc(i) ? ' <span style="color:var(--gold)">★</span>' : ""}</div>
+      <div class="y">${esc([years(p), place(p.birth.place)].filter(Boolean).join(" · "))}</div>
+      <div class="r">${esc(p.rel)}</div></button>`; }).join("");
+  $("#q2").addEventListener("input", e => {
+    const v = norm(e.target.value.trim()).split(/\s+/).filter(Boolean);
+    $("#pgrid").querySelectorAll(".pitem").forEach(x => x.style.display = v.every(w => x.dataset.h.includes(w)) ? "" : "none");
+  });
+})();
+
+/* ---------- start ---------- */
+(function(){
+  const m = location.hash.match(/^#p\/(\w+)/);
+  openPerson(m ? m[1] : ROOT, !!m);
+  addEventListener("hashchange", () => { const m2 = location.hash.match(/^#p\/(\w+)/); if (m2) openPerson(m2[1], true); });
+})();
+</script>
+</body>
+</html>
